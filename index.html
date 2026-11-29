@@ -3,18 +3,17 @@
 <html>
   <head>
     <title>Mathium-site</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" defer></script> <!-- Starts MJX-->
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <h1 >Bem-vindo ao Mathium!</h1>
     <h2>Vamos começar?</h2>
-    <form id="ageForm">
-      <label for="age">Qual é sua idade?</label>
-      <input type="number" id="age" min="1" required>
-      <button type="submit">Confirmar</button>
-    </form>
+    <input type="checkbox" id="addition">
+    <label for="addition">Adição</label>
+    <br>
+    <input type="checkbox" id="subtraction">
+    <label for="subtraction">Subtração</label>
     <script src="brain.js"></script>
   </body>
 </html>

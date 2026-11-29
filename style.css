@@ -1,5 +1,6 @@
 body {
-  font-family: "KaTeX_Main", serif;
+  font-family: 'Latin Modern Roman', 'Computer Modern', 'Times New Roman', Times, serif;
+  background-color: gray;
 }
 
 mjx-container {
