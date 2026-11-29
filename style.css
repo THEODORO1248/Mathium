@@ -1,6 +1,5 @@
 body {
-  font-family: 'Latin Modern Roman', 'Computer Modern', 'Times New Roman', Times, serif;
-  background-color: gray;
+    font-family: "Latin Modern Roman", "Computer Modern", "Palatino Linotype", serif;
 }
 
 mjx-container {
