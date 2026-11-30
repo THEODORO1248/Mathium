@@ -59,27 +59,23 @@ const subjects = [
     {id: "infiniteSeries", name: "Séries infinitas"},
     {id: "differentialEquations", name: "Equações diferenciais"}
 ];
-
 const container = document.getElementById("subjects");
 
 subjects.forEach(subject => {
+    const div = document.createElement("div");
+    div.className = "subject-row";
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.id = subject.id;
-
     const label = document.createElement("label");
     label.htmlFor = subject.id;
     label.textContent = subject.name;
-
-    container.append(checkbox, label);
-    container.append(document.createElement("br"));
+    div.append(checkbox, label);
+    container.append(div);
 });
-
-// Agora podemos acessar os elementos!
 const addition = document.getElementById("addition");
 const subtraction = document.getElementById("subtraction");
 let learned = [];
-
 subjects.forEach(subject => {
     const checkbox = document.getElementById(subject.id);
 
@@ -89,7 +85,6 @@ subjects.forEach(subject => {
         } else {
             learned = learned.filter(x => x !== subject.id);
         }
-
         console.log(learned);
     });
 });

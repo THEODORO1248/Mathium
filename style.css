@@ -1,7 +1,12 @@
 body {
-    font-family: "Latin Modern Roman", "Computer Modern", "Palatino Linotype", serif;
+    font-family: "Palatino";
 }
 
 mjx-container {
   font-size: 150% !important;
+}
+#subjects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
 }
